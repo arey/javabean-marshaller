@@ -61,7 +61,7 @@ public class ArtistFactory {
 
 ## Pre-requisites ##
 
-* Java 7 or above
+* Java 8 or above
 * Your JavaBeans should have of a no-arg constructors and getter/setter
 
 ## Quick Start ##
