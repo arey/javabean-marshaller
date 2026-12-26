@@ -136,12 +136,3 @@ Otherwise, generate IDE metadata with the related IDE maven plugin:
 
 * [Javapoet](https://github.com/square/javapoet) from Square and [Apache Common BeanUtils](https://commons.apache.org/proper/commons-beanutils/)
 * Uses [Maven](http://maven.apache.org/) as a build tool
-* Uses [Travis CI](http://www.travis-ci.org) for continuous integration builds whenever code is pushed into GitHub
-
-
-## Build Status ##
-
-* Travis: [![Build
-Status](https://travis-ci.org/arey/javabean-marshaller.png?branch=master)](https://travis-ci.org/arey/javabean-marshaller)
-* Coverage [![Coverage Status](https://coveralls.io/repos/github/arey/javabean-marshaller/badge.svg?branch=master)](https://coveralls.io/github/arey/javabean-marshaller?branch=master)
-
